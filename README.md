@@ -5,6 +5,7 @@ An AI-powered conversational chatbot built with **FastAPI, Groq API, HTML, CSS, 
 ## Live Demo
 
 **Try the chatbot:** [AI Chatbot — Live Application](https://ai-chatbot-frontend-kxlg.onrender.com)
+**Deployed on AWS:** [AI Chatbot — AWS Live Application](http://16.176.197.147/)
 
 **Source Code:** [GitHub Repository](https://github.com/gaurav-0400/ai-chatbot)
 
